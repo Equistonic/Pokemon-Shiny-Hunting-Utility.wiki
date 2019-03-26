@@ -1,0 +1,1 @@
+Welcome to the Pokemon Shiny Hunting Utility wiki!
